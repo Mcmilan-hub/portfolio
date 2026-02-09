@@ -1,0 +1,174 @@
+/* ================= RESET ================= */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ================= LAYOUT FIX (FOOTER BOTTOM) ================= */
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f1f5f9;
+    color: #0f172a;
+
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ================= NAVBAR ================= */
+nav {
+    background: #020617;
+    padding: 18px 60px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    color: white;
+    font-weight: 600;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+nav ul li a {
+    color: #cbd5f5;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+nav ul li a:hover {
+    color: #38bdf8;
+}
+
+/* ================= MAIN SECTION ================= */
+.section {
+    max-width: 1200px;
+    margin: 70px auto;
+    padding: 20px;
+    flex: 1;
+}
+
+/* ================= PAGE TITLE ================= */
+.section h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* ================= CARD / BOX STYLE ================= */
+.section p,
+.project-card,
+.contact-card {
+    background: #ffffff;
+    border-radius: 16px;
+    padding: 26px 28px;
+    margin-bottom: 24px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+    border-left: 6px solid #38bdf8;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    animation: slideUp 0.8s ease;
+}
+
+.section p:hover,
+.project-card:hover,
+.contact-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+
+/* Accent colors */
+.section p:nth-of-type(1),
+.project-card:nth-child(1) { border-color: #6366f1; }
+
+.section p:nth-of-type(2),
+.project-card:nth-child(2) { border-color: #22c55e; }
+
+.section p:nth-of-type(3),
+.project-card:nth-child(3) { border-color: #f59e0b; }
+
+.section p:nth-of-type(4) { border-color: #ec4899; }
+.section p:nth-of-type(5) { border-color: #38bdf8; }
+.section p:nth-of-type(6) { border-color: #a855f7; }
+
+/* Highlight text */
+b {
+    color: #0ea5e9;
+}
+
+/* ================= PROJECT LIST ================= */
+.project-card ul {
+    padding-left: 20px;
+}
+
+.project-card ul li {
+    margin-bottom: 8px;
+    color: #334155;
+}
+
+/* ================= CONTACT LINKS ================= */
+.social-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 18px;
+}
+
+.social-links a {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 14px 18px;
+    border-radius: 14px;
+    text-decoration: none;
+    font-weight: 500;
+    color: white;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.social-links a:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 35px rgba(0,0,0,0.2);
+}
+
+/* Platform colors */
+.insta { background: linear-gradient(135deg, #f58529, #dd2a7b, #8134af); }
+.mail { background: linear-gradient(135deg, #0ea5e9, #38bdf8); }
+.github { background: linear-gradient(135deg, #111827, #374151); }
+.linkedin { background: linear-gradient(135deg, #0077b5, #0ea5e9); }
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #020617;
+    color: #cbd5f5;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+    margin-top: auto;
+}
+
+/* ================= ANIMATION ================= */
+@keyframes slideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+    nav {
+        padding: 15px 30px;
+    }
+
+    .section h2 {
+        font-size: 28px;
+    }
+}
